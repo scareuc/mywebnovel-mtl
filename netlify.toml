@@ -1,0 +1,6 @@
+[build]
+  command = "bun run build"
+  publish = ".output/public"
+
+# Nitro's netlify preset emits functions to .netlify/functions-internal
+# and writes the routing redirects automatically — no extra config needed.
